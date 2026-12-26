@@ -1,0 +1,16 @@
+# Protect clinical datasets from accidental public commits
+*.csv
+*.xlsx
+*.xls
+*.zip
+data/*
+
+# Allow documentation and optional synthetic demo file inside data/
+!data/README.md
+!data/synthetic_cohort_demo.csv
+
+# R, RStudio & Jupyter / Colab artifacts
+.Rhistory
+.RData
+.Rproj.user/
+.ipynb_checkpoints/
